@@ -1,0 +1,666 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Bootstrap -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+  <title>Smart Automation — Full Page</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700;900&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    body {
+      background-image: url(images/Grid.png);
+    }
+  </style>
+</head>
+<body>
+  <!-- NAVBAR -->
+    <header class="navbar">
+      <div class="nav-container">
+        <!-- Logo -->
+        <div class="logo-container d-flex align-items-center">
+          <img src="images/Logo.png" alt="Logo" class="logo-img" />
+        </div>
+
+        <!-- Desktop Navigation -->
+        <nav id="navMenu" class="d-lg-flex align-items-center gap-3">
+          <a href="#" class="custom-nav">Home</a>
+          <a href="#" class="custom-nav">About Us</a>
+          <a href="#" class="custom-nav">Contact Us</a>
+
+          <nav>
+            <a
+              href="#"
+              class="custom-nav"
+              id="platformToggle"
+              aria-haspopup="true"
+              aria-expanded="false"
+            >
+              Platform
+            </a>
+
+            <ul
+              class="dropdown-menu"
+              id="platformMenu"
+              role="menu"
+              aria-labelledby="platformToggle"
+            >
+              <li role="none"><a role="menuitem" href="#">AI Workforce</a></li>
+              <li role="none"><a role="menuitem" href="#">MarketPlace</a></li>
+              <li role="none"><a role="menuitem" href="#">Automations</a></li>
+              <li role="none">
+                <a role="menuitem" href="#">Project Management</a>
+              </li>
+              <li role="none"><a role="menuitem" href="#">Payments</a></li>
+            </ul>
+          </nav>
+
+          <a href="#" class="custom-nav">Solutions</a>
+          <a href="#" class="custom-nav">Products</a>
+        </nav>
+
+        <div class="nav-auth d-lg-flex align-items-center gap-2">
+          <a href=""><button class="auth-btn">Log In</button></a>
+          <a href=""><button class="auth-btn">Sign Up</button></a>
+        </div>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          data-bs-toggle="offcanvas"
+          data-bs-target="#mobileMenu"
+        >
+          ☰
+        </button>
+      </div>
+    </header>
+
+    <div class="offcanvas offcanvas-end bg-dark text-white" id="mobileMenu">
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title">Menu</h5>
+        <button
+          type="button"
+          class="btn-close btn-close-white"
+          data-bs-dismiss="offcanvas"
+        ></button>
+      </div>
+
+      <div class="offcanvas-body">
+        <nav class="d-flex flex-column gap-2">
+          <a href="#" class="mobile-nav" data-bs-dismiss="offcanvas">Home</a>
+          <a href="#" class="mobile-nav" data-bs-dismiss="offcanvas"
+            >About Us</a
+          >
+          <a href="#" class="mobile-nav" data-bs-dismiss="offcanvas"
+            >Contact Us</a
+          >
+          <a
+            href="#"
+            class="custom-nav"
+            id="platformToggle"
+            aria-haspopup="true"
+            aria-expanded="false"
+          >
+            Platform
+          </a>
+
+          <ul
+            class="dropdown-menu"
+            id="platformMenu"
+            role="menu"
+            aria-labelledby="platformToggle"
+          >
+            <li role="none"><a role="menuitem" href="#">AI Workforce</a></li>
+            <li role="none"><a role="menuitem" href="#">MarketPlace</a></li>
+            <li role="none"><a role="menuitem" href="#">Automations</a></li>
+            <li role="none">
+              <a role="menuitem" href="#">Project Management</a>
+            </li>
+            <li role="none"><a role="menuitem" href="#">Payments</a></li>
+          </ul>
+          <ul
+            class="dropdown-menu"
+            id="solutionsMenu"
+            role="menu"
+            aria-labelledby="solutionToggle"
+          >
+            <li role="none"><a role="menuitem" href="#">Web Agency</a></li>
+            <li role="none">
+              <a role="menuitem" href="#">Digital Agency Startup</a>
+            </li>
+            <li role="none"><a role="menuitem" href="#">SaaS</a></li>
+            <li role="none">
+              <a role="menuitem" href="#">Social Media Agency</a>
+            </li>
+            <li role="none"><a role="menuitem" href="#">Marketing</a></li>
+            <li role="none">
+              <a role="menuitem" href="#">Creative Agencies</a>
+            </li>
+            <li role="none"><a role="menuitem" href="#">Software vendor</a></li>
+            <li role="none"><a role="menuitem" href="#">Sales</a></li>
+          </ul>
+          <a href="#" class="mobile-nav" data-bs-dismiss="offcanvas"
+            >Products</a
+          >
+        </nav>
+
+        <div class="mt-4 d-flex flex-column gap-2">
+          <a href=""><button class="auth-btn w-100">Log In</button></a>
+          <a href=""><button class="auth-btn w-100">Sign Up</button></a>
+        </div>
+      </div>
+    </div>
+
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <video id="heroVideo" class="hero_video" autoplay muted loop playsinline poster="assets/hero.jpg">
+      <source src="images/WhatsApp Video 2025-11-18 at 4.05.47 AM.mp4" type="video/mp4">
+    </video>
+    <div class="hero_overlay"></div>
+
+    <div class="container hero__content">
+      <div class="badge">
+        <p>Our AI platform streamlines your workflow</p>
+      </div>
+
+      <h1 class="hero__title">Empower Your Business<br/>Through Smart Automation.</h1>
+
+      <p class="hero__subtitle">Automate repetitive tasks, optimise campaigns, and convert more customers with a single intelligent suite.</p>
+
+      <div class="hero__actions">
+        <a class="btn primary" id="ctaStart" href="#pricing">Start 14 Days Free Trial</a>
+        <button class="btn ghost" id="howBtn"><span class="play">▶</span> How It Works</button>
+        
+      </div>
+    </div>
+  </section>
+
+  
+  </section>
+  <div class="demo-strip">
+  <div class="demo-strip__inner">
+    <div class="scrolling-wrapper">
+      <button class="demo-btn">Book a Demo</button>
+      <button class="demo-btn">Book a Demo</button>
+      <button class="demo-btn">Book a Demo</button>
+      <button class="demo-btn">Book a Demo</button>
+      <button class="demo-btn">Book a Demo</button>
+      <!-- Repeat buttons for seamless scroll -->
+      <button class="demo-btn">Book a Demo</button>
+      <button class="demo-btn">Book a Demo</button>
+      <button class="demo-btn">Book a Demo</button>
+      <button class="demo-btn">Book a Demo</button>
+      <button class="demo-btn">Book a Demo</button>
+      <button class="demo-btn">Book a Demo</button>
+    </div>
+  </div>
+</div>
+
+
+<section class="image-layout">
+
+  <!-- Left 2 Images -->
+  <div class="side left">
+    <img src="images/website analytics picture.png" alt="Left Image 1">
+    <img src="images/Performance picture.png" alt="Left Image 2">
+  </div>
+
+  <!-- Big Center Image -->
+  <div class="center">
+    <img src="images/Dashboard picture (1).png" alt="Center Big Image">
+  </div>
+
+  <!-- Right 2 Images -->
+<div class="side right">
+  <img src="images/girl picture.png" class="right-big" alt="Right Image 1">
+  <img src="images/trust platform picture.png" class="right-small" alt="Right Image 2">
+</div>
+
+</section>
+<section class="key-features-section">
+
+  <!-- Scrolling text -->
+  <div class="scroll-box">
+    <div class="scroll-text">KEY FEATURES — KEY FEATURES — KEY FEATURES</div>
+  </div>
+
+  <!-- Images layout -->
+  <div class="features-images">
+
+    <!-- Big top image -->
+    <img src="images/lead generation picture with button.png" class="feature-big" alt="Big Feature Image">
+
+    <!-- Two small images -->
+    <div class="small-images">
+      <img src="images/Lead generation perfomance picture.png" class="smallImg1" alt="Small Feature Image 1">
+      <img src="images/Global traffic flow picture.png" class="smallImg2" alt="Small Feature Image 2">
+    </div>
+
+  </div>
+
+</section>
+<section class="ai-section">
+    <div class="ai-container">
+
+        <h1 class="ai-title">
+            The <span class="highlight">AI Automation</span> Platform <br>
+            Trusted By Thousands To Turn <br>
+            Clicks Into <span class="highlight">Leads.</span>
+        </h1>
+
+        <p class="ai-subtext">
+            Say goodbye to manual hustle — it’s time for AI to automate your 
+            marketing and lead generation.
+        </p>
+
+        <!-- Stats Bar -->
+        <div class="stats-bar">
+            <div class="stat-item"><strong>10K+</strong><br>Active Users</div>
+            <div class="stat-item"><strong>43K+</strong><br>Projects completed</div>
+            <div class="stat-item"><strong>12K+</strong><br>tasks automated</div>
+            <div class="stat-item"><strong>5M</strong><br>Leads Proceed</div>
+            <div class="stat-item"><strong>98%</strong><br>Satisfaction rate</div>
+            <div class="stat-item"><strong>24/7</strong><br>Active Monitoring</div>
+        </div>
+
+        <h2 class="features-title">
+            All The <span class="highlight">Features</span> You Need in One Place
+        </h2>
+
+        <!-- Features Grid -->
+        <div class="features-grid">
+
+            <div class="feature-card">
+                <div class="icon-circle">
+                  <img src="icons/streamline-cyber-color_headphone.svg" alt="">
+                </div>
+                <h3>Dynamic Call Conversations</h3>
+                <p>Live voice conversations with all your inbound calls.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="icon-circle">
+                  <img src="icons/noto-v1_hourglass-with-flowing-sand.svg" alt="">
+                </div>
+                <h3>Flexible Work Hours</h3>
+                <p>Your phone rings first, AI takes over if no one answers.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="icon-circle">
+                  <img src="icons/streamline-cyber-color_computer-device-connection.svg" alt="">
+                </div>
+                <h3>Efficient Call Routing</h3>
+                <p>Forward calls to team members under certain conditions.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="icon-circle">
+                  <img src="icons/Group.svg" alt="">
+                </div>
+                <h3>Gather Insights</h3>
+                <p>Capture all the most important lead information.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="icon-circle">
+                  <img src="icons/material-icon-theme_folder-mail.svg" alt="">
+                </div>
+                <h3>Inbox Highlights</h3>
+                <p>Get notifications with summary & recording of calls.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="icon-circle">
+                  <img src="icons/Group-1.svg" alt="">
+                </div>
+                <h3>Run Automated Flow</h3>
+                <p>Automatically follow up with new leads after calls.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="icon-circle">
+                  <img src="icons/ant-design_setting-twotone.svg" alt="">
+                </div>
+                <h3>Tone Adjustment</h3>
+                <p>Represent the unique culture of your business.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="icon-circle">
+                  <img src="icons/solar_diploma-verified-bold-duotone.svg" alt="">
+                </div>
+                <h3>Clear and Powerful Prompts</h3>
+                <p>Let your employee handle work without complications.</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+<section class="testimonial-section">
+
+    <!-- Heading -->
+    <div class="heading-box">
+    
+    <div class="scroll-box">
+        <span class="small-text scroll-text">Testimonials</span>
+    </div>
+
+    <h2>Our Happy <span>Customers</span></h2>
+</div>
+
+</div>
+
+
+    </div>
+
+    <!-- CENTER SCROLL AREA -->
+    <div class="center-box">
+        <div class="scroll-track">
+
+            <!-- CARD 1 -->
+            <div class="test-card">
+        <div class="text">
+          <h2>Our clients trust us — and love the results they get!</h2>
+          <p>Real stories. Real results. Trusted by businesses that grow with us.</p>
+        </div>
+
+        <div class="card-content">
+          <div class="bottom-images">
+            <img src="images/WhatsApp Image 2025-11-20 at 2.04.05 AM (1).jpeg" class="uimg" />
+            <img src="images/WhatsApp Image 2025-11-20 at 2.04.05 AM.jpeg" class="uimg" />
+            <img src="images/WhatsApp Image 2025-11-20 at 2.04.06 AM.jpeg" class="uimg" />
+          </div>
+
+          <div class="rating-box">
+            <p class="rating">4.9/5 ⭐⭐⭐⭐⭐</p>
+            <p class="small">Trusted by 24+ happy clients</p>
+          </div>
+        </div>
+      </div>
+
+            <!-- CARD 2 -->
+            <div class="test-card">
+        <div class="text">
+          <h2>Our clients trust us — and love the results they get!</h2>
+          <p>Real stories. Real results. Trusted by businesses that grow with us.</p>
+        </div>
+
+        <div class="card-content">
+          <div class="bottom-images">
+            <img src="images/WhatsApp Image 2025-11-20 at 2.04.05 AM (1).jpeg" class="uimg" />
+            <img src="images/WhatsApp Image 2025-11-20 at 2.04.05 AM.jpeg" class="uimg" />
+            <img src="images/WhatsApp Image 2025-11-20 at 2.04.06 AM.jpeg" class="uimg" />
+          </div>
+
+          <div class="rating-box">
+            <p class="rating">4.9/5 ⭐⭐⭐⭐⭐</p>
+            <p class="small">Trusted by 24+ happy clients</p>
+          </div>
+        </div>
+      </div>
+
+            <!-- CARD 3 -->
+            <div class="test-card">
+        <div class="text">
+          <h2>Our clients trust us — and love the results they get!</h2>
+          <p>Real stories. Real results. Trusted by businesses that grow with us.</p>
+        </div>
+
+        <div class="card-content">
+          <div class="bottom-images">
+            <img src="images/WhatsApp Image 2025-11-20 at 2.04.05 AM (1).jpeg" class="uimg" />
+            <img src="images/WhatsApp Image 2025-11-20 at 2.04.05 AM.jpeg" class="uimg" />
+            <img src="images/WhatsApp Image 2025-11-20 at 2.04.06 AM.jpeg" class="uimg" />
+          </div>
+
+          <div class="rating-box">
+            <p class="rating">4.9/5 ⭐⭐⭐⭐⭐</p>
+            <p class="small">Trusted by 24+ happy clients</p>
+          </div>
+        </div>
+      </div>
+            <!-- DUPLICATE FOR INFINITE LOOP -->
+            <div class="test-card">
+        <div class="text">
+          <h2>Our clients trust us — and love the results they get!</h2>
+          <p>Real stories. Real results. Trusted by businesses that grow with us.</p>
+        </div>
+
+        <div class="card-content">
+          <div class="bottom-images">
+            <img src="images/WhatsApp Image 2025-11-20 at 2.04.05 AM (1).jpeg" class="uimg" />
+            <img src="images/WhatsApp Image 2025-11-20 at 2.04.05 AM.jpeg" class="uimg" />
+            <img src="images/WhatsApp Image 2025-11-20 at 2.04.06 AM.jpeg" class="uimg" />
+          </div>
+
+          <div class="rating-box">
+            <p class="rating">4.9/5 ⭐⭐⭐⭐⭐</p>
+            <p class="small">Trusted by 24+ happy clients</p>
+          </div>
+        </div>
+      </div>
+        </div>
+    </div>
+
+</section>
+<section class="pricing-section">
+
+    <!-- Scrolling Title -->
+    <div class="scroll-title">
+        <span>Flexible Pricing Plan • Flexible Pricing Plan • Flexible Pricing Plan •</span>
+    </div>
+
+    <!-- Main Title -->
+    <h1 class="pricing-title">Choose Your <span class="bold">Plan</span></h1>
+
+    <!-- Buttons -->
+    <div class="pricing-buttons">
+        <button class="btn active">Monthly</button>
+        <button class="btn">Yearly</button>
+        <button class="btn highlight">Save 20%</button>
+    </div>
+
+    <!-- Pricing Cards -->
+    <div class="pricing-cards">
+
+        <!-- Card 1 -->
+        <div class="pricing-card">
+            <h2>Starter</h2>
+            <p class="price">perfect for small business getting started</p>
+            <h1>$99.9/</h1>
+            <ul>
+                <li>✔ Up to 1000 leades per month</li>
+                <li>✔ Basic AI Automation</li>
+                <li>✔ Email and Support System</li>
+            </ul>
+            <button class="pricing-card-btn">Upgrade to Starter</button>
+        </div>
+
+        <!-- Center Card BIG -->
+        <div class="pricing-card center-card">
+            <h2>Best Deal</h2>
+          <hr>
+            <p class="price">Starter</p>
+            <h3>Perfect for Growing Agencies And Teams</h3>
+            <h1>$14.99/</h1>
+            <ul>
+                <li>✔ Up to 10,000 leads per month</li>
+                <li>✔ Advanced AI Automation</li>
+                <li>✔ OmniChat Support</li>
+            </ul>
+            <button class="pricing-card-btn">Upgrade Now</button>
+            <p>30-days money back Guarantee</p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="pricing-card">
+            <h2>Enterprise</h2>
+            <p>Perfect for large Organizations with Custom needs</p>
+            <h1>$19.99/</h1>
+            <p class="price"></p>
+            <ul>
+                <li>✔ Unlimited Leads</li>
+                <li>✔ Full AI Customization</li>
+                <li>✔ Multi-tenant Platform</li>
+            </ul>
+            <button class="pricing-card-btn">Upgrade to Enterprise</button>
+        </div>
+
+    </div>
+
+</section>
+<section class="hero-section">
+  <div class="hero-left">
+    <h1>
+      Spark <span>new ideas</span> and craft powerful content in seconds —
+      let our AI assistant turn your <span>creativity</span> into impact!
+    </h1>
+
+    <button class="demo-btn">Book a Demo</button>
+  </div>
+
+  <div class="hero-right">
+    <img src="images/Book section demo pictures (1).png" alt="Woman using tablet">
+  </div>
+</section>
+<!-- footer -->
+    <footer class="pt-5 pb-4">
+      <div class="container-footer">
+        <div class="row desktop-footer">
+          <div class="col-md-2 mb-4">
+            <img src="images/Logo.png" class="img-fluid mb-3" alt="" />
+          </div>
+
+          <div class="col-md-2 footer-col">
+            <h6 class="footer-title">Solutions</h6>
+            <ul class="list-unstyled">
+              <li>Web Agency</li>
+              <li>Digital Agency StartUps</li>
+              <li>SAAS</li>
+              <li>Social Media Agency</li>
+              <li>Marketing</li>
+              <li>Creative Agencies</li>
+              <li>Software Vendor</li>
+              <li>Sales</li>
+            </ul>
+          </div>
+
+          <div class="col-md-2 footer-col">
+            <h6 class="footer-title">Platform</h6>
+            <ul class="list-unstyled">
+              <li>AI Workforce</li>
+              <li>Marketplace</li>
+              <li>Automations</li>
+              <li>Project Management</li>
+              <li>Payments</li>
+            </ul>
+          </div>
+
+          <div class="col-md-2 footer-col">
+            <h6 class="footer-title">Areas we handle</h6>
+            <ul class="list-unstyled">
+              <li>Primary Care</li>
+              <li>Dental Practices</li>
+              <li>Salons</li>
+              <li>Home Services</li>
+              <li>Restaurants</li>
+              <li>Automotive Dealerships</li>
+              <li>Real Estate</li>
+              <li>Veterinary Clinics</li>
+              <li>Professional Services</li>
+              <li>Retail & E-commerce</li>
+              <li>Financial Services</li>
+              <li>Education & Tutoring</li>
+              <li>Mental Health</li>
+              <li>Gyms, Fitness Studios</li>
+              <li>Senior Care</li>
+              <li>Landscaping</li>
+              <li>Events & Venue</li>
+              <li>Logistics</li>
+              <li>Nonprofit Fundraising</li>
+              <li>SaaS, Agencies</li>
+            </ul>
+          </div>
+
+          <div class="col-md-2 footer-col mb-3">
+            <h6 class="footer-title">Company</h6>
+            <ul class="list-unstyled">
+              <a class="text-decoration-none" href="#"><li>About Us</li></a>
+              <a class="text-decoration-none" href="#"> <li>Contact Us</li></a>
+              <li>FAQs</li>
+              <li>Pricing</li>
+            </ul>
+          </div>
+          <div class="col-md-2 footer-col">
+            <h6 class="footer-title">Benefits</h6>
+            <ul class="list-unstyled">
+              <li>Review Management</li>
+              <li>Phone and Calling</li>
+            </ul>
+            <div class="col-md-2 footer-col">
+              <h6 class="footer-title">Products</h6>
+              <ul class="list-unstyled">
+                <li>AI WebChat</li>
+                <li>CRM</li>
+              </ul>
+            </div>
+            <div class="col-md-12 text-white text-start mt-5">
+              <p class="email me-5 mb-0"><strong>Email</strong></p>
+              <p>Info@DaitchPro.com</p>
+              <p class="mb-0"><strong>Phone Number</strong></p>
+              <p>+1 (309) 230-950</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="mobile-only text-center">
+        <img
+          src="images/Logo.png"
+          class="img-fluid mb-3"
+          alt="DaitchPro Logo"
+          style="max-width: 170px"
+        />
+      </div>
+      <div class="newsletter text-start ms-5">
+        <h6>Subscribe To our Newsletter</h6>
+        <div class="d-flex text-start mt-4">
+          <input type="email" class="me-2 p-2" placeholder="Your Email" />
+          <button class="btn px-4">Get Started</button>
+        </div>
+      </div>
+      <div class="mobile-only text-center text-white">
+        <p class="mb-1"><strong>Email:</strong> Info@DaitchPro.com</p>
+        <p><strong>Phone:</strong> +1 (309) 230‑950</p>
+      </div>
+
+      <div class="text-center text-secondary mt-5">
+        © 2024 Copyright — DaitchPro| Designed by DaitchPro Team | All Rights
+        Reserved | Powered by AI Automation
+      </div>
+      <div class="mobile-only text-center mt-3">
+        <i class="fa-brands fa-facebook fa-2x me-3" style="color: #1877f2"></i>
+        <i class="fa-brands fa-twitter fa-2x me-3" style="color: #1da1f2"></i>
+        <i
+          class="fa-brands fa-square-instagram fa-2x"
+          style="color: #e4405f"
+        ></i>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
